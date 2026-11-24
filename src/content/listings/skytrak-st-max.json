@@ -1,0 +1,100 @@
+{
+  "name": "SkyTrak ST Max",
+  "directoryType": "product",
+  "brand": "SkyTrak",
+  "technology": "Photometric camera, sits beside the ball",
+  "summary": "SkyTrak ST Max golf simulator packages from 3 retailers, from $4,395 ready to play, with the software you pay for each year.",
+  "differentiator": "Cheap to buy, dear to run: course play starts at $299.99 a year (Core: Foresight), three times Garmin’s, and SkyTrak is not on GSPro’s supported list, so there is no cheaper route. Over five years the software ($1,500) adds about a third to the cheapest package.",
+  "url": "https://www.skytrakgolf.com/",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "SkyTrak ST MAX SIG Golf Simulator Package",
+      "price": 3895,
+      "url": "https://shopindoorgolf.com/products/skytrak-st-max-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": "SkyTrak Basic Plan",
+      "note": null,
+      "readyPrice": 4395,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "PlayBetter",
+      "name": "SkyTrak ST MAX with PlayBetter SimStudio COMPLETE",
+      "price": 4695,
+      "url": "https://www.playbetter.com/products/skytrak-st-max-with-playbetter-simstudio-complete-package",
+      "projector": true,
+      "softwareIncluded": "1 year Foresight Course Play ($250 value), 14-day Essential trial",
+      "note": null,
+      "readyPrice": 4695,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "SkyTrak ST Max Retractable",
+      "price": 5190.99,
+      "url": "https://rainorshinegolf.com/products/skytrak-st-max-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5190.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "SkyTrak ST Max SwingBay",
+      "price": 5349,
+      "url": "https://rainorshinegolf.com/products/skytrak-st-max-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5349,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Essential (no course play)",
+        "perYear": 99.99
+      },
+      {
+        "name": "Core: Foresight (50+ courses)",
+        "perYear": 299.99
+      },
+      {
+        "name": "Core: Trackman (50+ courses)",
+        "perYear": 349.99
+      },
+      {
+        "name": "Elite (100+ courses)",
+        "perYear": 599.99
+      }
+    ],
+    "courses": {
+      "label": "Core: Foresight",
+      "perYear": 299.99
+    },
+    "gspro": null,
+    "note": "SkyTrak is not on GSPro’s list of supported launch monitors as of the date we read it."
+  },
+  "bestFor": "Someone who wants SkyTrak’s own app and course libraries and does not want a PC.",
+  "skipIf": "You want GSPro.",
+  "watchOut": [
+    "PlayBetter’s package includes a year of Foresight course play, which offsets the first year of software."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/skytrak-st-max-golf-simulator-package",
+    "https://www.playbetter.com/products/skytrak-st-max-with-playbetter-simstudio-complete-package",
+    "https://rainorshinegolf.com/products/skytrak-st-max-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/skytrak-st-max-swingbay-golf-simulator-package",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://www.skytrakgolf.com/pages/membership",
+    "https://gsprogolf.com/"
+  ]
+}

@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, DATA_DATE_LABEL, SIG_PROJECTOR, YEARS } from '../lib/site';
+---
+<BaseLayout title="How We Price Golf Simulators: Method and Limits" description="How this site turns retailer package prices and brand software plans into a ready-to-play price and a five-year cost, and what it leaves out.">
+  <div class="wrap prose">
+    <p class="crumbs"><a href="/">Home</a> / How we compare</p>
+    <h1>How we compare</h1>
+    <p class="lead">Every figure here was read on a retailer's or brand's own page on {DATA_DATE_LABEL}. We add them up; we do not test simulators.</p>
+
+    <h2>Which packages</h2>
+    <p>Full simulator packages (launch monitor, enclosure or screen, hitting mat) from four US retailers: Rain or Shine Golf, Shop Indoor Golf, PlayBetter and Total Golf Simulators. Net-only practice bundles are left out because they are not simulators. A package whose contents we did not check is shown but not used for the cheapest price.</p>
+
+    <h2>Ready to play</h2>
+    <p>Rain or Shine Golf, PlayBetter and Total Golf Simulators include a projector at the listed price on the package pages we read. Shop Indoor Golf's SIG packages do not, so we add its cheapest projector option, {`$${SIG_PROJECTOR}`} (Optoma ZW351ST-B), to reach a ready-to-play price. A larger screen, a better projector or flooring costs more at every retailer.</p>
+
+    <h2>The {YEARS}-year total</h2>
+    <p>The cheapest ready-to-play package plus {YEARS} years of the cheapest priced way to play courses on that monitor: the brand's own plan or the all-in GSPro cost, whichever is lower, at list price. Some packages include a first year of software; we do not subtract it, so the total errs high rather than low. A PC for GSPro, tax, shipping and installation are not counted.</p>
+
+    <h2>GSPro</h2>
+    <p>The GSPro column is what it costs a year to run GSPro on that monitor, including any brand plan GSPro needs first. Uneekor's free plan blocks third-party software; Foresight+ Silver (Bushnell and Foresight) does not allow GSPro, Gold does. Monitors not on GSPro's supported list are marked so.</p>
+
+    <h2>What we did not do</h2>
+    <ul>
+      <li>We did not request quotes, call retailers or use the products. <strong>We have not tested any launch monitor.</strong></li>
+      <li>We did not check every package page. Inclusions come from at least one package page per retailer line, and the exceptions we found are noted on each listing.</li>
+      <li>A few software prices (Rapsodo, Full Swing, Trackman, Square Golf) were read from the text of the brand's own pages as shown in search results; their listings say so.</li>
+    </ul>
+
+    <h2>How listings are ordered</h2>
+    <p>Cost tables are sorted by price, cheapest first. Nobody pays to be listed or to move up, and the order never reflects a commission.</p>
+
+    <h2 id="corrections">Corrections</h2>
+    <p>Each listing shows the date we read it. Prices change often, especially around holidays. See the <a href="/corrections/">corrections page</a>.{CONTACT_EMAIL && <> Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</>}</p>
+  </div>
+</BaseLayout>

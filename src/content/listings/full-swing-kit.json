@@ -1,0 +1,74 @@
+{
+  "name": "Full Swing KIT",
+  "directoryType": "product",
+  "brand": "Full Swing",
+  "technology": "Radar, sits behind the golfer",
+  "summary": "Full Swing KIT golf simulator packages from 1 retailer, from $7,340 ready to play, with the software you pay for each year.",
+  "differentiator": "Rain or Shine is the only one of the four retailers with a full KIT package. Full Swing’s gameplay plan is $299 a year, and GSPro lists the KIT, so rounds cost $250 to $299 a year either way.",
+  "url": "https://www.fullswinggolf.com/kit-launch-monitor/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Full Swing KIT Retractable",
+      "price": 7339.99,
+      "url": "https://rainorshinegolf.com/products/full-swing-kit-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7339.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Full Swing KIT SwingBay",
+      "price": 7498,
+      "url": "https://rainorshinegolf.com/products/full-swing-kit-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7498,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Full Swing Premium App",
+        "perYear": 99
+      },
+      {
+        "name": "KIT Basic gameplay (E6 Connect features, rotating content)",
+        "perYear": 299
+      },
+      {
+        "name": "Full Swing GOLF for KIT",
+        "perYear": 499
+      }
+    ],
+    "courses": {
+      "label": "KIT Basic gameplay",
+      "perYear": 299
+    },
+    "gspro": {
+      "label": "GSPro (whether a KIT plan is also needed was not stated)",
+      "perYear": 250
+    },
+    "note": "Full Swing prices read from the text of Full Swing’s own pages as shown in search results."
+  },
+  "bestFor": "Radar buyers who want Full Swing’s data at mid-range price.",
+  "skipIf": "You want competing quotes.",
+  "watchOut": [
+    "Full Swing says KIT packages need a subscription; which plan is required was not stated on the pages we read."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/full-swing-kit-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/full-swing-kit-swingbay-golf-simulator-package",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://www.fullswinggolf.com/full-swing-studio/",
+    "https://www.fullswinggolf.com/blog/full-swing-kit-gameplay-software-basic-subscription-package/",
+    "https://gsprogolf.com/"
+  ]
+}

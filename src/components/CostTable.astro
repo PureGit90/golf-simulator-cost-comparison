@@ -1,0 +1,41 @@
+---
+import { cheapest, spread, fiveYear, cheapestPlay, usd } from '../lib/cost';
+import { YEARS } from '../lib/site';
+
+export interface Props { listings: any[]; caption: string; }
+const { listings, caption } = Astro.props;
+const rows = listings
+  .map((l) => {
+    const c = cheapest(l.data.packages);
+    return { l, c, s: spread(l.data.packages), f: fiveYear(l.data.packages, l.data.software) };
+  })
+  .sort((a, b) => (a.c?.readyPrice ?? Infinity) - (b.c?.readyPrice ?? Infinity));
+---
+<div class="table-wrap">
+  <table class="stack cost">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Launch monitor</th>
+        <th scope="col">Cheapest ready to play</th>
+        <th scope="col">Same monitor, price gap</th>
+        <th scope="col">Cheapest course play a year</th>
+        <th scope="col">GSPro a year</th>
+        <th scope="col">{YEARS}-year total</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(({ l, c, s, f }) => (
+        <tr>
+          <th scope="row"><a href={`/listings/${l.id}/`}>{l.data.name}</a><br /><span class="small">{l.data.technology}</span></th>
+          <td data-label="Cheapest ready to play">{c ? <>{usd(c.readyPrice)}<br /><span class="small">{c.retailer}</span></> : 'Not computed'}</td>
+          <td data-label="Same monitor, price gap">{s != null ? usd(s) : <span class="small">One retailer</span>}</td>
+          <td data-label="Course play a year">{cheapestPlay(l.data.software) ? usd(cheapestPlay(l.data.software)!.perYear) : <span class="small">Not checked</span>}</td>
+          <td data-label="GSPro a year">{l.data.software.gspro ? usd(l.data.software.gspro.perYear) : <span class="small">Not supported</span>}</td>
+          <td data-label={`${YEARS}-year total`}><strong>{f != null ? usd(f) : 'Not computed'}</strong></td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="small">Ready to play means the package price plus a projector where the retailer leaves it out (Shop Indoor Golf, cheapest option $500). The {YEARS}-year total adds {YEARS} years of the cheaper of the brand's own course-play plan and the all-in GSPro cost, at list price, without subtracting first years some packages include. A PC for GSPro is not counted. Sorted by price, cheapest first; nobody pays for placement.</p>

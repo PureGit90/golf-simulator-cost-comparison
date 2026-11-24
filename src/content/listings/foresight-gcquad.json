@@ -1,0 +1,79 @@
+{
+  "name": "Foresight GCQuad",
+  "directoryType": "product",
+  "brand": "Foresight Sports",
+  "technology": "Photometric camera, sits beside the ball",
+  "summary": "Foresight GCQuad golf simulator packages from 1 retailer, from $13,340 ready to play, with the software you pay for each year.",
+  "differentiator": "Only Rain or Shine sells it as a full package among the four retailers we read. Software is the same Foresight+ price as the GC3 ($494 a year for course play), so the $6,000 step over a GC3 package is all hardware.",
+  "url": "https://www.foresightsports.com/products/gcquad",
+  "category": "Over $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Foresight GCQuad Retractable",
+      "price": 13339.99,
+      "url": "https://rainorshinegolf.com/products/foresight-sports-gcquad-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 13339.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Foresight GCQuad SwingBay",
+      "price": 13498,
+      "url": "https://rainorshinegolf.com/products/foresight-gcquad-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 13498,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Foresight+ Free (core data, 10 sessions of history)",
+        "perYear": 0
+      },
+      {
+        "name": "Foresight+ Silver",
+        "perYear": 199
+      },
+      {
+        "name": "Course Pass add-on, 42 courses (needs Silver or Gold)",
+        "perYear": 295
+      },
+      {
+        "name": "Course Pass Pro add-on, 136 courses",
+        "perYear": 595
+      },
+      {
+        "name": "Foresight+ Gold (third-party integrations)",
+        "perYear": 599
+      }
+    ],
+    "courses": {
+      "label": "Silver plus Course Pass",
+      "perYear": 494
+    },
+    "gspro": {
+      "label": "Foresight+ Gold plus a separate GSPro licence",
+      "perYear": 849
+    },
+    "note": "Foresight says Silver members cannot use GSPro; Gold members can, with a separate GSPro subscription."
+  },
+  "bestFor": "Club fitting grade data at home.",
+  "skipIf": "You mostly play rounds; the GC3 does that for about $6,000 less.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/foresight-sports-gcquad-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/foresight-gcquad-swingbay-golf-simulator-package",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://plus.foresightsports.com/",
+    "https://gsprogolf.com/"
+  ]
+}

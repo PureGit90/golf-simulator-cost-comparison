@@ -1,0 +1,105 @@
+{
+  "name": "Garmin Approach R50",
+  "directoryType": "product",
+  "brand": "Garmin",
+  "technology": "Camera, sits beside the ball, built-in screen",
+  "summary": "Garmin Approach R50 golf simulator packages from 4 retailers, from $7,000 ready to play, with the software you pay for each year.",
+  "differentiator": "The widest price spread in this comparison for one monitor: $6,999.99 ready to play at Shop Indoor Golf (with its $500 projector) against $9,099 at Total Golf Simulators, a $2,099 gap for the same R50. Software stays at Garmin’s $99.99 a year, the cheapest course play among camera units here.",
+  "url": "https://www.garmin.com/en-US/garmin-technology/golf-science/monitors-simulators/simulators-subscriptions/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Garmin Approach R50 SIG Golf Simulator Package",
+      "price": 6499.99,
+      "url": "https://shopindoorgolf.com/products/garmin-approach-r50-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 6999.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "PlayBetter",
+      "name": "Garmin Approach R50 with PlayBetter SimStudio COMPLETE",
+      "price": 7494.99,
+      "url": "https://www.playbetter.com/products/garmin-approach-r50-home-golf-simulator-studio-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": "Also includes a wireless HDMI transmitter.",
+      "readyPrice": 7494.99,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Garmin Approach R50 Retractable",
+      "price": 7839.99,
+      "url": "https://rainorshinegolf.com/products/garmin-approach-r50-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7839.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Garmin Approach R50 SwingBay",
+      "price": 7998.99,
+      "url": "https://rainorshinegolf.com/products/garmin-approach-r50-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7998.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Garmin R50 Approach Golf Simulator Package, Upgrade",
+      "price": 9099,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/garmin-r50-approach-golf-simulator-package-upgrade",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": "BenQ TK701STi projector and upgraded screen (read on the package page).",
+      "readyPrice": 9099,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Garmin Golf membership (Home Tee Hero, 43,000+ courses)",
+        "perYear": 99.99
+      }
+    ],
+    "courses": {
+      "label": "Garmin Golf membership",
+      "perYear": 99.99
+    },
+    "gspro": {
+      "label": "GSPro only; no Garmin plan needed for third-party software",
+      "perYear": 250
+    },
+    "note": "Garmin says third-party simulators (GSPro, E6, Awesome Golf) need only their own subscription."
+  },
+  "bestFor": "Camera accuracy beside the ball without a PC or a $300-plus yearly plan.",
+  "skipIf": "You plan to play GSPro anyway; then cheaper GSPro-ready cameras exist.",
+  "watchOut": [
+    "Shop Indoor Golf’s price does not include a projector; we add its cheapest option ($500)."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/garmin-approach-r50-golf-simulator-package",
+    "https://www.playbetter.com/products/garmin-approach-r50-home-golf-simulator-studio-package",
+    "https://rainorshinegolf.com/products/garmin-approach-r50-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/garmin-approach-r50-swingbay-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/garmin-r50-approach-golf-simulator-package-upgrade",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://www.garmin.com/en-US/garmin-technology/golf-science/monitors-simulators/simulators-subscriptions/",
+    "https://www.garmin.com/en-US/p/850633/",
+    "https://gsprogolf.com/"
+  ]
+}

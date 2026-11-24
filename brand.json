@@ -1,0 +1,53 @@
+{
+  "siteName": "Golf Simulator Cost Compared",
+  "markStyle": "flag",
+  "palette": {
+    "deep": "#14301f",
+    "chalk": "#f4f6f1",
+    "ink": "#17201a",
+    "muted": "#4e5a52",
+    "rule": "#d5ddd3",
+    "primary": "#22603a",
+    "accent": "#8a4b08",
+    "bar1": "#5fa86f",
+    "bar2": "#a8d5b0",
+    "bar3": "#e4b23c"
+  },
+  "headline": [
+    "68 packages.",
+    "Ready to play,",
+    "plus software."
+  ],
+  "sub": [
+    "Four retailers, 23 launch monitors,",
+    "every figure from their own pages."
+  ],
+  "footnote": "Read November 23, 2026",
+  "panel": {
+    "title": "Uneekor EYE MINI Lite",
+    "subtitle": "Same monitor, ready to play",
+    "rows": [
+      [
+        "PlayBetter",
+        "$4,694",
+        ""
+      ],
+      [
+        "Shop Indoor Golf + projector",
+        "$4,800",
+        ""
+      ],
+      [
+        "Rain or Shine Golf",
+        "$5,040",
+        ""
+      ],
+      [
+        "Total Golf Simulators",
+        "$5,500",
+        ""
+      ]
+    ],
+    "source": "Retailers' own package pages"
+  }
+}

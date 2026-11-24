@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME, CONTACT_EMAIL, OPERATOR_NAME, OPERATOR_PLACE, DATA_DATE_LABEL } from '../lib/site';
+
+const listings = await getCollection('listings');
+const packageCount = listings.reduce((n, l) => n + l.data.packages.length, 0);
+---
+<BaseLayout title="About This Site and Who Runs It" description={`Who runs ${SITE_NAME}, why it exists, how it is paid for, and what it has and has not done.`}>
+  <div class="wrap prose">
+    <p class="crumbs"><a href="/">Home</a> / About</p>
+    <h1>Who runs this site, and why it exists</h1>
+    <p class="lead">Retailers each price their own bundles, and none of them adds up the software you keep paying for. This site puts the packages side by side and does that sum.</p>
+
+    <h2>Who runs it</h2>
+    <p>{SITE_NAME} is operated by {OPERATOR_NAME} in {OPERATOR_PLACE}. It is an independent site. No retailer or brand owns it, pays to be listed, or reviews what we write before it is published.</p>
+    {CONTACT_EMAIL && <p>You can reach us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>}
+
+    <h2>What we did</h2>
+    <p>On {DATA_DATE_LABEL} we read {packageCount} package listings for {listings.length} launch monitors on four retailers' sites, and the software plan pages of each brand and of GSPro. Every listing links to the pages we read.</p>
+
+    <h2>What we did not do</h2>
+    <p>We did not request quotes, call retailers or use the products. We have not tested any launch monitor, and nothing here is a recommendation to buy one.</p>
+
+    <h2>How the site is paid for</h2>
+    <p>Some links may become affiliate links, marked as sponsored in the page code and disclosed on the <a href="/affiliate-disclosure/">affiliate disclosure</a> page. Whether a retailer has a program does not decide whether its packages are listed, where they appear or what we say about them.</p>
+
+    <h2>If we got something wrong</h2>
+    <p>Tell us and we will check it against the retailer's page and fix it. The process and a log of corrections are on the <a href="/corrections/">corrections page</a>.</p>
+  </div>
+</BaseLayout>

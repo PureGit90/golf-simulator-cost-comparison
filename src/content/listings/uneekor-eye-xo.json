@@ -1,0 +1,105 @@
+{
+  "name": "Uneekor EYE XO",
+  "directoryType": "product",
+  "brand": "Uneekor",
+  "technology": "Overhead camera",
+  "summary": "Uneekor EYE XO golf simulator packages from 3 retailers, from $8,341 ready to play, with the software you pay for each year.",
+  "differentiator": "Shop Indoor Golf has the lowest sticker price ($8,319.99) but no projector; with its $500 projector, Rain or Shine’s retractable package ($8,340.99, projector included) is cheaper by $479. A case where the headline price misleads.",
+  "url": "https://uneekor.com/en-us",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE XO Retractable",
+      "price": 8340.99,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-xo-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 8340.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE XO SwingBay",
+      "price": 8499,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-xo-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 8499,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Uneekor EYE XO SIG Golf Simulator Package",
+      "price": 8319.99,
+      "url": "https://shopindoorgolf.com/products/uneekor-eye-xo-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 8819.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Uneekor XO Golf Simulator Package, Upgrade",
+      "price": 12100,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-xo-golf-simulator-package-upgrade",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 12100,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Player (free: driving range, no third-party software)",
+        "perYear": 0
+      },
+      {
+        "name": "Pro (third-party software, Refine with 5 courses)",
+        "perYear": 199
+      },
+      {
+        "name": "Pro+ (Pro plus a GSPro year)",
+        "perYear": 299
+      },
+      {
+        "name": "Champion+ (with GSPro)",
+        "perYear": 499
+      },
+      {
+        "name": "Ultimate+ (with GSPro)",
+        "perYear": 699
+      }
+    ],
+    "courses": {
+      "label": "Pro (Refine, 5 courses)",
+      "perYear": 199
+    },
+    "gspro": {
+      "label": "Pro+ (includes GSPro); the free Player plan does not allow third-party software",
+      "perYear": 299
+    },
+    "note": "GSPro on a Uneekor needs at least the Pro plan. Pro+ at $299 is cheaper than Pro plus a separate GSPro licence ($449)."
+  },
+  "bestFor": "Overhead camera buyers who want to see the real ready-to-play price.",
+  "skipIf": "The EYE XR covers your needs for about $640 less.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/uneekor-eye-xo-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/uneekor-eye-xo-swingbay-golf-simulator-package",
+    "https://shopindoorgolf.com/products/uneekor-eye-xo-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-xo-golf-simulator-package-upgrade",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://uneekor.com/en-us/discover/software-and-memberships",
+    "https://gsprogolf.com/"
+  ]
+}

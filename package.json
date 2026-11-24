@@ -1,0 +1,17 @@
+{
+  "name": "directory-site-template",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "@astrojs/sitemap": "^3.0.0",
+    "@fontsource/barlow-semi-condensed": "^5.0.0",
+    "@fontsource-variable/source-serif-4": "^5.0.0"
+  }
+}

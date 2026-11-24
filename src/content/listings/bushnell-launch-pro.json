@@ -1,0 +1,107 @@
+{
+  "name": "Bushnell Launch Pro",
+  "directoryType": "product",
+  "brand": "Bushnell Golf",
+  "technology": "Photometric camera, sits beside the ball",
+  "summary": "Bushnell Launch Pro golf simulator packages from 3 retailers, from $4,200 ready to play, with the software you pay for each year.",
+  "differentiator": "The biggest gap between package price and running cost here. PlayBetter sells it ready to play for $4,199.99, but it runs on Foresight+: course play is Silver plus Course Pass ($494 a year), and GSPro needs Gold ($599) plus GSPro ($250), $849 a year. Five years of course play costs more than half the package.",
+  "url": "https://www.bushnellgolf.com/products/launch-pro",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "PlayBetter",
+      "name": "Bushnell Launch Pro Circle B with PlayBetter SimStudio COMPLETE",
+      "price": 4199.99,
+      "url": "https://www.playbetter.com/products/bushnell-launch-pro-playbetter-simstudio-home-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4199.99,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Bushnell Launch Pro SIG10 Golf Simulator Package",
+      "price": 4999.99,
+      "url": "https://shopindoorgolf.com/products/bushnell-launch-pro-sig10-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5499.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Bushnell Launch Pro Retractable",
+      "price": 6338.99,
+      "url": "https://rainorshinegolf.com/products/bushnell-launch-pro-retractable-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 6338.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Bushnell Launch Pro SwingBay",
+      "price": 6498,
+      "url": "https://rainorshinegolf.com/products/bushnell-launch-pro-swingbay-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 6498,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Foresight+ Free (core data, 10 sessions of history)",
+        "perYear": 0
+      },
+      {
+        "name": "Foresight+ Silver",
+        "perYear": 199
+      },
+      {
+        "name": "Course Pass add-on, 42 courses (needs Silver or Gold)",
+        "perYear": 295
+      },
+      {
+        "name": "Course Pass Pro add-on, 136 courses",
+        "perYear": 595
+      },
+      {
+        "name": "Foresight+ Gold (third-party integrations)",
+        "perYear": 599
+      }
+    ],
+    "courses": {
+      "label": "Silver plus Course Pass",
+      "perYear": 494
+    },
+    "gspro": {
+      "label": "Foresight+ Gold plus a separate GSPro licence",
+      "perYear": 849
+    },
+    "note": "Foresight says Silver members cannot use GSPro; Gold members can, with a separate GSPro subscription."
+  },
+  "bestFor": "Someone who will use Foresight’s own software and courses.",
+  "skipIf": "You want cheap GSPro; a Garmin, FlightScope or Square costs $250 a year for the same program.",
+  "watchOut": [
+    "$2,139 between PlayBetter and Rain or Shine’s cheapest package for the same monitor, and $2,298 to its SwingBay."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://www.playbetter.com/products/bushnell-launch-pro-playbetter-simstudio-home-golf-simulator-package",
+    "https://shopindoorgolf.com/products/bushnell-launch-pro-sig10-golf-simulator-package",
+    "https://rainorshinegolf.com/products/bushnell-launch-pro-retractable-package",
+    "https://rainorshinegolf.com/products/bushnell-launch-pro-swingbay-package",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://plus.foresightsports.com/",
+    "https://gsprogolf.com/"
+  ]
+}

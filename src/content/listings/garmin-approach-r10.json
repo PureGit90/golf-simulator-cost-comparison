@@ -1,0 +1,79 @@
+{
+  "name": "Garmin Approach R10",
+  "directoryType": "product",
+  "brand": "Garmin",
+  "technology": "Radar, sits behind the golfer",
+  "summary": "Garmin Approach R10 golf simulator packages from 2 retailers, from $3,099 ready to play, with the software you pay for each year.",
+  "differentiator": "The cheapest full package in this comparison and the cheapest course play: $99.99 a year of Garmin Golf runs Home Tee Hero with no PC. That makes it the lowest five-year total here, but it reads the ball by radar from behind you, so it needs more depth behind the hitting spot than the camera units that sit beside the ball.",
+  "url": "https://www.garmin.com/en-US/p/695391",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Garmin R10 Golf Simulator Package",
+      "price": 3099,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/garmin-r10-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": "BenQ TH671ST projector included (read on the package page).",
+      "readyPrice": 3099,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Garmin Approach R10 Retractable",
+      "price": 3740.99,
+      "url": "https://rainorshinegolf.com/products/garmin-r10-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 3740.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Garmin Approach R10 SwingBay",
+      "price": 3898.99,
+      "url": "https://rainorshinegolf.com/products/garmin-r10-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": "GSPro first year ($250 value)",
+      "note": null,
+      "readyPrice": 3898.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Garmin Golf membership (Home Tee Hero, 43,000+ courses)",
+        "perYear": 99.99
+      }
+    ],
+    "courses": {
+      "label": "Garmin Golf membership",
+      "perYear": 99.99
+    },
+    "gspro": {
+      "label": "GSPro only; no Garmin plan needed for third-party software",
+      "perYear": 250
+    },
+    "note": "Garmin says third-party simulators (GSPro, E6, Awesome Golf) need only their own subscription."
+  },
+  "bestFor": "A first simulator on a fixed budget, especially if you do not want to buy a gaming PC.",
+  "skipIf": "Your room is short from hitting spot to screen, or you want club-face data.",
+  "watchOut": [
+    "Total Golf Simulators’ cheaper R10 packages under $2,000 are net-only practice setups, not full simulators, and are left out here."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://totalgolfsimulators.com/collections/sim-packages/products/garmin-r10-golf-simulator-package",
+    "https://rainorshinegolf.com/products/garmin-r10-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/garmin-r10-swingbay-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://www.garmin.com/en-US/garmin-technology/golf-science/monitors-simulators/simulators-subscriptions/",
+    "https://www.garmin.com/en-US/p/850633/",
+    "https://gsprogolf.com/"
+  ]
+}

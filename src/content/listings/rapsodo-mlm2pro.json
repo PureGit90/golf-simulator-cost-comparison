@@ -1,0 +1,57 @@
+{
+  "name": "Rapsodo MLM2PRO",
+  "directoryType": "product",
+  "brand": "Rapsodo",
+  "technology": "Radar and camera, sits behind the golfer",
+  "summary": "Rapsodo MLM2PRO golf simulator packages from 1 retailer, from $3,740 ready to play, with the software you pay for each year.",
+  "differentiator": "One full package among the four retailers (Rain or Shine, $3,739.99, a year of GSPro included). Rapsodo’s own course play needs Studios at $399.99 a year, so GSPro at $250 is the cheaper way to play rounds on it.",
+  "url": "https://rapsodo.com/",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Rapsodo MLM2PRO Retractable",
+      "price": 3739.99,
+      "url": "https://rainorshinegolf.com/products/rapsodo-mlm2pro-retractable-package",
+      "projector": true,
+      "softwareIncluded": "GSPro first year ($250 value)",
+      "note": "SportScreen Vanish retractable screen, Optoma ZW350ST projector (read on the package page).",
+      "readyPrice": 3739.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Core",
+        "perYear": 199.99
+      },
+      {
+        "name": "Rapsodo Studios (adds 4K courses)",
+        "perYear": 399.99
+      }
+    ],
+    "courses": {
+      "label": "Rapsodo Studios",
+      "perYear": 399.99
+    },
+    "gspro": {
+      "label": "GSPro (whether a Rapsodo plan is also needed was not stated on the pages we read)",
+      "perYear": 250
+    },
+    "note": "Rapsodo prices read from the text of Rapsodo’s membership page as shown in search results."
+  },
+  "bestFor": "Cheap entry with a GSPro year included.",
+  "skipIf": "You want several retailers to choose from.",
+  "watchOut": [
+    "Rapsodo’s $1,449 practice bundle is a net setup, not a full simulator, and is left out."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/rapsodo-mlm2pro-retractable-package",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://rapsodo.com/pages/rapsodo-golf-memberships",
+    "https://gsprogolf.com/"
+  ]
+}

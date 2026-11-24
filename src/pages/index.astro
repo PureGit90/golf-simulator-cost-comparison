@@ -1,0 +1,97 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CostTable from '../components/CostTable.astro';
+import { SITE_NAME, CATEGORIES, HERO_PANEL, DATA_DATE_LABEL } from '../lib/site';
+import { cheapest, fiveYear, usd } from '../lib/cost';
+
+const listings = (await getCollection('listings')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const packageCount = listings.reduce((n, l) => n + l.data.packages.length, 0);
+const byFive = listings
+  .map((l) => ({ l, f: fiveYear(l.data.packages, l.data.software) }))
+  .filter((x) => x.f != null)
+  .sort((a, b) => a.f! - b.f!);
+const low = byFive[0];
+const lowest = listings.map((l) => ({ l, c: cheapest(l.data.packages) })).sort((a, b) => a.c!.readyPrice! - b.c!.readyPrice!)[0];
+const faq = [
+  {
+    q: 'How much does a golf simulator cost?',
+    a: `In the ${packageCount} full packages we read on ${DATA_DATE_LABEL}, ready-to-play prices start at ${usd(lowest.c!.readyPrice!)} (${lowest.l.data.name} at ${lowest.c!.retailer}) and run past $17,000 for a Trackman iO. Course-play software adds $0 to $1,100 a year on top.`,
+  },
+  {
+    q: 'What is the cheapest golf simulator to own for five years?',
+    a: `${low.l.data.name}: ${usd(low.f!)} for the cheapest full package plus five years of its cheapest way to play courses at list price, before any free first year.`,
+  },
+  {
+    q: 'Does the same launch monitor cost the same everywhere?',
+    a: 'Not as a full package. The Uneekor EYE MINI Lite ranges from $4,694 to $5,500 ready to play across four retailers, and the Garmin R50 from $7,000 to $9,099, because each retailer bundles a different screen, projector and software year.',
+  },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: `${SITE_NAME}: launch monitors`,
+    itemListElement: listings.map((listing, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: listing.data.name,
+      url: new URL(`/listings/${listing.id}/`, Astro.site ?? 'https://example.com').toString(),
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<BaseLayout title="Golf Simulator Cost: Packages and Software Compared" description={`What a golf simulator costs: ${packageCount} packages from four retailers, priced ready to play, plus five years of software.`} jsonLd={jsonLd}>
+  <section class="hero">
+    <div class={HERO_PANEL ? 'wrap' : 'wrap solo'}>
+      <div>
+        <h1>What a golf simulator really costs</h1>
+        <p>{packageCount} full packages for {listings.length} launch monitors from four retailers, each priced ready to play, with the software you pay every year added up over five years.</p>
+        <p><a class="btn" href="#costs">See the cost table</a></p>
+      </div>
+      {HERO_PANEL && (
+        <div class="sheet" aria-label={HERO_PANEL.title}>
+          <h2>{HERO_PANEL.title}</h2>
+          {HERO_PANEL.subtitle && <p class="trip">{HERO_PANEL.subtitle}</p>}
+          <dl>
+            {HERO_PANEL.rows.map((r) => (
+              <div class={`row${r.kind ? ' ' + r.kind : ''}`}><dt>{r.label}</dt><dd>{r.value}</dd></div>
+            ))}
+          </dl>
+          <p class="src"><a href={HERO_PANEL.source.href}>{HERO_PANEL.source.label}</a>, read {DATA_DATE_LABEL}.</p>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <div class="wrap">
+    <h2 id="costs">Golf simulator cost by launch monitor</h2>
+    <p class="intro">The package price is only part of it. Some retailers leave out the projector, and five years of software can cost more than the enclosure itself (Rain or Shine sells its SwingBay screen and enclosure alone for $1,999).</p>
+    <CostTable listings={listings} caption={`${listings.length} launch monitors, cheapest ready-to-play package and five-year cost`} />
+
+    <h2>Browse by budget</h2>
+    <ul class="paths">
+      {CATEGORIES.map((c) => (
+        <li>
+          <h3><a href={`/category/${c.slug}/`}>{c.name}</a></h3>
+          <p>{listings.filter((l) => l.data.category === c.name).length} launch monitors. {c.intro}</p>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Questions, answered from the table</h2>
+    <div class="faq">
+      {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+    </div>
+
+    <div class="panel">
+      <h2>What this site is not</h2>
+      <p>It does not test simulators or rank them on quality. Prices are read from each retailer's and brand's own pages on {DATA_DATE_LABEL}. Read <a href="/how-we-compare/">how we compare</a> and <a href="/about/">who runs this site</a>.</p>
+    </div>
+  </div>
+</BaseLayout>

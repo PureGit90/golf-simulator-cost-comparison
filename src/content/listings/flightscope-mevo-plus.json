@@ -1,0 +1,60 @@
+{
+  "name": "FlightScope Mevo+",
+  "directoryType": "product",
+  "brand": "FlightScope",
+  "technology": "Radar, sits behind the golfer",
+  "summary": "FlightScope Mevo+ golf simulator packages from 2 retailers, from $4,400 ready to play, with the software you pay for each year.",
+  "differentiator": "Costs more than the newer Mevo Gen2 at both retailers that sell both ($650 more at Shop Indoor Golf, $1,077 more at Total Golf Simulators), and we could not confirm on FlightScope’s pages that it carries the Gen2’s no-subscription courses. Check the Gen2 first.",
+  "url": "https://flightscope.com/",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "FlightScope Mevo+ SIG Golf Simulator Package",
+      "price": 3899.99,
+      "url": "https://shopindoorgolf.com/products/flightscope-mevo-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4399.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "FlightScope Mevo+ Golf Simulator Package with Optoma Projector",
+      "price": 5042.37,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/4-5-6-000-sim-package-mevo-rsg-1",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5042.37,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [],
+    "courses": {
+      "label": "GSPro (the brand’s own plans were not checked)",
+      "perYear": 250
+    },
+    "gspro": {
+      "label": "GSPro",
+      "perYear": 250
+    },
+    "note": "FlightScope's own software plans were not checked; the course-play figure uses GSPro, which lists this monitor as supported and needs a Windows PC."
+  },
+  "bestFor": "Someone who specifically wants the Mevo+ hardware.",
+  "skipIf": "The Mevo Gen2 fits your room; it is cheaper here.",
+  "watchOut": [
+    "Software figure assumes GSPro; FlightScope’s own Mevo+ plans were not checked."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/flightscope-mevo-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/4-5-6-000-sim-package-mevo-rsg-1",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://gsprogolf.com/"
+  ]
+}

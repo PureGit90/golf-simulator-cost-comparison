@@ -1,0 +1,67 @@
+{
+  "name": "Bushnell LPi",
+  "directoryType": "product",
+  "brand": "Bushnell Golf",
+  "technology": "Photometric camera, sits beside the ball",
+  "summary": "Bushnell LPi golf simulator packages from 1 retailer, from $5,498 ready to play, with the software you pay for each year.",
+  "differentiator": "Sold as a full package by only one of the four retailers, so no price comparison is possible. It shares the Launch Pro’s Foresight+ software costs ($494 a year for course play, $849 for GSPro), which is what to budget for.",
+  "url": "https://www.bushnellgolf.com/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Bushnell LPi SwingBay",
+      "price": 5498,
+      "url": "https://rainorshinegolf.com/products/bushnell-lpi-swingbay-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5498,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Foresight+ Free (core data, 10 sessions of history)",
+        "perYear": 0
+      },
+      {
+        "name": "Foresight+ Silver",
+        "perYear": 199
+      },
+      {
+        "name": "Course Pass add-on, 42 courses (needs Silver or Gold)",
+        "perYear": 295
+      },
+      {
+        "name": "Course Pass Pro add-on, 136 courses",
+        "perYear": 595
+      },
+      {
+        "name": "Foresight+ Gold (third-party integrations)",
+        "perYear": 599
+      }
+    ],
+    "courses": {
+      "label": "Silver plus Course Pass",
+      "perYear": 494
+    },
+    "gspro": {
+      "label": "Foresight+ Gold plus a separate GSPro licence",
+      "perYear": 849
+    },
+    "note": "Foresight says Silver members cannot use GSPro; Gold members can, with a separate GSPro subscription."
+  },
+  "bestFor": "Buyers set on Bushnell who prefer Rain or Shine.",
+  "skipIf": "You want to compare prices before buying.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/bushnell-lpi-swingbay-package",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://plus.foresightsports.com/",
+    "https://gsprogolf.com/"
+  ]
+}

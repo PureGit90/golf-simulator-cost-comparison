@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DATA_DATE_LABEL, YEARS } from '../lib/site';
+import { usd, perYear } from '../lib/cost';
+
+const listings = (await getCollection('listings')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+// One row per software ecosystem: monitors that share the same software block are grouped.
+const groups = new Map<string, { names: string[]; sw: (typeof listings)[number]['data']['software'] }>();
+for (const l of listings) {
+  const key = JSON.stringify(l.data.software);
+  const g = groups.get(key) ?? { names: [], sw: l.data.software };
+  g.names.push(l.data.name);
+  groups.set(key, g);
+}
+const rows = [...groups.values()].sort((a, b) => (a.sw.courses?.perYear ?? Infinity) - (b.sw.courses?.perYear ?? Infinity));
+const faq = [
+  { q: 'How much does GSPro cost?', a: 'GSPro costs $250 a year on its own site. Some launch monitors need a brand plan before GSPro will connect: Uneekor needs Pro or Pro+ ($299 a year includes GSPro), and Bushnell and Foresight need Foresight+ Gold ($599 a year) plus the $250 GSPro licence.' },
+  { q: 'Which launch monitors have no software subscription?', a: 'The FlightScope Mevo Gen2 includes 8 E6 Connect courses for life with no mandatory subscription, and Square Golf needs no subscription for practice. Course libraries beyond those still cost money.' },
+  { q: 'Which launch monitors do not run GSPro?', a: 'SkyTrak, Trackman and the TruGolf Apogee are not on GSPro’s supported list as of the date we read it. They play courses on their own software.' },
+];
+const jsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<BaseLayout title="Golf Simulator Software Costs: GSPro and Brand Plans" description={`What golf simulator software costs a year for each launch monitor: brand plans, GSPro and what GSPro needs first. Read ${DATA_DATE_LABEL}.`} jsonLd={jsonLd}>
+  <div class="wrap prose wide">
+    <p class="crumbs"><a href="/">Home</a> / Software costs</p>
+    <h1>Golf simulator software costs</h1>
+    <p class="lead">The bill that keeps coming. Over {YEARS} years, course-play software ranges from $0 to {usd(5 * 1100)} depending on the launch monitor, and GSPro is not always just $250.</p>
+    <div class="table-wrap">
+      <table class="stack">
+        <caption>Software by launch monitor family, cheapest course play first</caption>
+        <thead><tr><th scope="col">Launch monitors</th><th scope="col">Cheapest course play</th><th scope="col">GSPro, all-in a year</th><th scope="col">{YEARS} years of course play</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <th scope="row">{r.names.join(', ')}</th>
+              <td data-label="Cheapest course play">{r.sw.courses ? <>{perYear(r.sw.courses.perYear)}<br /><span class="small">{r.sw.courses.label}</span></> : 'Not checked'}</td>
+              <td data-label="GSPro, all-in a year">{r.sw.gspro ? <>{perYear(r.sw.gspro.perYear)}<br /><span class="small">{r.sw.gspro.label}</span></> : 'Not on GSPro’s list'}</td>
+              <td data-label={`${YEARS} years of course play`}>{r.sw.courses ? usd(YEARS * r.sw.courses.perYear) : 'Not computed'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="small">List prices from each brand's own pages and gsprogolf.com, read {DATA_DATE_LABEL}. Free first years that some packages include are not subtracted. GSPro needs a Windows PC with at least a 3060-class graphics card.</p>
+    <div class="faq">
+      {faq.map((f) => (<><h2>{f.q}</h2><p>{f.a}</p></>))}
+    </div>
+  </div>
+</BaseLayout>

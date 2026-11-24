@@ -1,0 +1,68 @@
+{
+  "name": "Trackman iO",
+  "directoryType": "product",
+  "brand": "Trackman",
+  "technology": "Overhead radar",
+  "summary": "Trackman iO golf simulator packages from 2 retailers, from $17,300 ready to play, with the software you pay for each year.",
+  "differentiator": "The most expensive software here: Trackman Home is $700 a year (70 courses) and Home Complete $1,100 (550+), and Trackman does not run GSPro. The first year comes with the iO, but five years at list is $3,500 to $5,500 on top of a $17,000 package.",
+  "url": "https://www.trackman.com/golf/solutions/home-golf-simulator",
+  "category": "Over $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Trackman iO SIG Golf Simulator Package",
+      "price": 16799.99,
+      "url": "https://shopindoorgolf.com/products/trackman-io-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 17299.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Trackman iO SwingBay",
+      "price": 17494,
+      "url": "https://rainorshinegolf.com/products/trackman-io-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 17494,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Home (about 70 courses)",
+        "perYear": 700
+      },
+      {
+        "name": "Home Complete (550+ courses)",
+        "perYear": 1100
+      }
+    ],
+    "courses": {
+      "label": "Trackman Home (first year included with the iO)",
+      "perYear": 700
+    },
+    "gspro": null,
+    "note": "Trackman is not on GSPro’s supported list; course play runs on Trackman’s own software."
+  },
+  "bestFor": "Trackman’s data and courses, with the budget for its software.",
+  "skipIf": "You want GSPro’s community courses.",
+  "watchOut": [
+    "The two packages are $194 apart once Shop Indoor Golf’s projector is added."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/trackman-io-golf-simulator-package",
+    "https://rainorshinegolf.com/products/trackman-io-swingbay-golf-simulator-package",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://www.trackman.com/golf/products/tech-setup",
+    "https://www.trackman.com/blog/golf-simulator-sim-builder-guide",
+    "https://gsprogolf.com/"
+  ]
+}

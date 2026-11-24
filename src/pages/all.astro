@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CostTable from '../components/CostTable.astro';
+import { DATA_DATE_LABEL } from '../lib/site';
+
+const listings = await getCollection('listings');
+const packageCount = listings.reduce((n, l) => n + l.data.packages.length, 0);
+---
+<BaseLayout title={`All ${listings.length} Golf Simulator Packages Compared`} description={`${packageCount} golf simulator packages for ${listings.length} launch monitors, ready-to-play prices and five-year software cost. Read ${DATA_DATE_LABEL}.`}>
+  <div class="wrap prose wide">
+    <p class="crumbs"><a href="/">Home</a> / All packages</p>
+    <h1>All {listings.length} launch monitors and their packages</h1>
+    <p class="lead">{packageCount} full packages from Rain or Shine Golf, Shop Indoor Golf, PlayBetter and Total Golf Simulators, read on {DATA_DATE_LABEL}.</p>
+    <CostTable listings={listings} caption={`${listings.length} launch monitors, cheapest first`} />
+  </div>
+</BaseLayout>

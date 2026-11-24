@@ -1,0 +1,92 @@
+{
+  "name": "Foresight GC3",
+  "directoryType": "product",
+  "brand": "Foresight Sports",
+  "technology": "Photometric camera, sits beside the ball",
+  "summary": "Foresight GC3 golf simulator packages from 2 retailers, from $7,300 ready to play, with the software you pay for each year.",
+  "differentiator": "Close to a tie once the projector is counted: $7,299.99 at Shop Indoor Golf against $7,339.99 at Rain or Shine, $40 apart. Foresight says GC3 buyers get a year of Silver with Course Pass for a limited time (to December 31, 2026), worth $494 of the software cost.",
+  "url": "https://www.foresightsports.com/products/gc3",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Foresight Sports GC3 SIG Golf Simulator Package",
+      "price": 6799.99,
+      "url": "https://shopindoorgolf.com/products/foresight-sports-gc3-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7299.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Foresight GC3 Retractable",
+      "price": 7339.99,
+      "url": "https://rainorshinegolf.com/products/foresight-gc3-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7339.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Foresight GC3 SwingBay",
+      "price": 7498,
+      "url": "https://rainorshinegolf.com/products/foresight-gc3-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7498,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Foresight+ Free (core data, 10 sessions of history)",
+        "perYear": 0
+      },
+      {
+        "name": "Foresight+ Silver",
+        "perYear": 199
+      },
+      {
+        "name": "Course Pass add-on, 42 courses (needs Silver or Gold)",
+        "perYear": 295
+      },
+      {
+        "name": "Course Pass Pro add-on, 136 courses",
+        "perYear": 595
+      },
+      {
+        "name": "Foresight+ Gold (third-party integrations)",
+        "perYear": 599
+      }
+    ],
+    "courses": {
+      "label": "Silver plus Course Pass",
+      "perYear": 494
+    },
+    "gspro": {
+      "label": "Foresight+ Gold plus a separate GSPro licence",
+      "perYear": 849
+    },
+    "note": "Foresight says Silver members cannot use GSPro; Gold members can, with a separate GSPro subscription."
+  },
+  "bestFor": "Foresight data quality, bought before the year-end software offer ends.",
+  "skipIf": "You want GSPro on a budget ($849 a year on Foresight+ Gold).",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/foresight-sports-gc3-golf-simulator-package",
+    "https://rainorshinegolf.com/products/foresight-gc3-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/foresight-gc3-swingbay-golf-simulator-package",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://plus.foresightsports.com/",
+    "https://gsprogolf.com/"
+  ]
+}

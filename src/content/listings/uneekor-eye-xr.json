@@ -1,0 +1,95 @@
+{
+  "name": "Uneekor EYE XR",
+  "directoryType": "product",
+  "brand": "Uneekor",
+  "technology": "Overhead camera",
+  "summary": "Uneekor EYE XR golf simulator packages from 3 retailers, from $7,700 ready to play, with the software you pay for each year.",
+  "differentiator": "The cheapest overhead camera package here ($7,699.99 ready to play at Shop Indoor Golf). Overhead mounting keeps the floor clear for left- and right-handed players. The spread is $3,400 to Total Golf Simulators’ upgrade package.",
+  "url": "https://uneekor.com/en-us",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Uneekor EYE XR SIG Golf Simulator Package",
+      "price": 7199.99,
+      "url": "https://shopindoorgolf.com/products/uneekor-eye-xr-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7699.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE XR SwingBay",
+      "price": 8999,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-xr-swingbay-golf-simulator",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 8999,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Uneekor XR Golf Simulator Package, Upgrade",
+      "price": 11100,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-xr-golf-simulator-package-upgrade",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 11100,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Player (free: driving range, no third-party software)",
+        "perYear": 0
+      },
+      {
+        "name": "Pro (third-party software, Refine with 5 courses)",
+        "perYear": 199
+      },
+      {
+        "name": "Pro+ (Pro plus a GSPro year)",
+        "perYear": 299
+      },
+      {
+        "name": "Champion+ (with GSPro)",
+        "perYear": 499
+      },
+      {
+        "name": "Ultimate+ (with GSPro)",
+        "perYear": 699
+      }
+    ],
+    "courses": {
+      "label": "Pro (Refine, 5 courses)",
+      "perYear": 199
+    },
+    "gspro": {
+      "label": "Pro+ (includes GSPro); the free Player plan does not allow third-party software",
+      "perYear": 299
+    },
+    "note": "GSPro on a Uneekor needs at least the Pro plan. Pro+ at $299 is cheaper than Pro plus a separate GSPro licence ($449)."
+  },
+  "bestFor": "A shared room with left- and right-handed golfers.",
+  "skipIf": "Your ceiling cannot take a mounted unit.",
+  "watchOut": [
+    "Total Golf Simulators’ upgrade package includes a better screen and projector, so part of the gap is real hardware."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/uneekor-eye-xr-golf-simulator-package",
+    "https://rainorshinegolf.com/products/uneekor-eye-xr-swingbay-golf-simulator",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-xr-golf-simulator-package-upgrade",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://uneekor.com/en-us/discover/software-and-memberships",
+    "https://gsprogolf.com/"
+  ]
+}

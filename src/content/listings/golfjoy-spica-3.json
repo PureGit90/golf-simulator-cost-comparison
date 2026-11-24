@@ -1,0 +1,57 @@
+{
+  "name": "GolfJoy Spica 3",
+  "directoryType": "product",
+  "brand": "GolfJoy",
+  "technology": "Camera",
+  "summary": "GolfJoy Spica 3 golf simulator packages from 1 retailer, from $5,999 ready to play, with the software you pay for each year.",
+  "differentiator": "Only Total Golf Simulators sells it as a package among the four retailers. GSPro lists it, so rounds cost $250 a year, but at $5,999 it sits above the EYE MINI and Square Golf packages that are sold in several places.",
+  "url": "https://www.golfjoy.com/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Golf Joy Spica 3 Simulator Package",
+      "price": 5999,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/golf-joy-spica-3-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5999,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Golf Joy Spica 3 Golf Simulator Package, Upgrade",
+      "price": 7299,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/golf-joy-spica-3-golf-simulator-package-upgrade",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7299,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [],
+    "courses": {
+      "label": "GSPro (the brand’s own plans were not checked)",
+      "perYear": 250
+    },
+    "gspro": {
+      "label": "GSPro",
+      "perYear": 250
+    },
+    "note": "GolfJoy's own software plans were not checked; the course-play figure uses GSPro, which lists this monitor as supported and needs a Windows PC."
+  },
+  "bestFor": "Buyers who already want the Spica 3.",
+  "skipIf": "You want a choice of retailers.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://totalgolfsimulators.com/collections/sim-packages/products/golf-joy-spica-3-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/golf-joy-spica-3-golf-simulator-package-upgrade",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://gsprogolf.com/"
+  ]
+}

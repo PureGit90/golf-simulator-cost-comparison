@@ -1,0 +1,104 @@
+{
+  "name": "FlightScope Mevo Gen2",
+  "directoryType": "product",
+  "brand": "FlightScope",
+  "technology": "Radar, sits behind the golfer",
+  "summary": "FlightScope Mevo Gen2 golf simulator packages from 4 retailers, from $3,750 ready to play, with the software you pay for each year.",
+  "differentiator": "The only monitor here with course play at no yearly cost: FlightScope includes 8 E6 Connect courses for life and states no mandatory subscription. Eight courses is a small library, but it makes the five-year total equal to the package price, and GSPro ($250 a year) is there when you want more.",
+  "url": "https://flightscope.com/pages/mevo-gen2",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "FlightScope Mevo Gen2 SIG Golf Simulator Package",
+      "price": 3249.99,
+      "url": "https://shopindoorgolf.com/products/flightscope-mevo-gen2-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 3749.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "FlightScope Mevo Gen 2 Golf Simulator Package",
+      "price": 3965,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/flightscope-mevo-gen-2-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 3965,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    },
+    {
+      "retailer": "PlayBetter",
+      "name": "FlightScope Mevo Gen2 with PlayBetter SimStudio COMPLETE",
+      "price": 4144,
+      "url": "https://www.playbetter.com/products/flightscope-mevo-gen2-with-playbetter-simstudio-complete-golf-simulator-studio-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4144,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "FlightScope Mevo Gen2 Retractable",
+      "price": 4439.99,
+      "url": "https://rainorshinegolf.com/products/flightscope-mevo-2-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4439.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "FlightScope Mevo Gen2 SwingBay",
+      "price": 4599,
+      "url": "https://rainorshinegolf.com/products/flightscope-mevo-2-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4599,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "FS Golf app with 8 E6 Connect courses for life",
+        "perYear": 0
+      }
+    ],
+    "courses": {
+      "label": "Included: 8 E6 Connect courses, no subscription",
+      "perYear": 0
+    },
+    "gspro": {
+      "label": "GSPro",
+      "perYear": 250
+    },
+    "note": "FlightScope states no mandatory monthly or annual subscription for the Mevo Gen2."
+  },
+  "bestFor": "A buyer who hates subscriptions and can live with eight courses at first.",
+  "skipIf": "You want hundreds of courses from day one without a PC.",
+  "watchOut": [
+    "The cheapest package at each of the four retailers falls within $690 once Shop Indoor Golf’s projector is counted."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/flightscope-mevo-gen2-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/flightscope-mevo-gen-2-golf-simulator-package",
+    "https://www.playbetter.com/products/flightscope-mevo-gen2-with-playbetter-simstudio-complete-golf-simulator-studio-package",
+    "https://rainorshinegolf.com/products/flightscope-mevo-2-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/flightscope-mevo-2-swingbay-golf-simulator-package",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://flightscope.com/pages/mevo-gen2",
+    "https://gsprogolf.com/"
+  ]
+}

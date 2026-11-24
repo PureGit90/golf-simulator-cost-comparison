@@ -1,0 +1,76 @@
+{
+  "name": "Square Golf",
+  "directoryType": "product",
+  "brand": "Square Golf",
+  "technology": "Camera, sits beside the ball",
+  "summary": "Square Golf golf simulator packages from 2 retailers, from $3,695 ready to play, with the software you pay for each year.",
+  "differentiator": "The cheapest camera-beside-the-ball package here ($3,694.99 at PlayBetter, projector included), and no subscription for practice. GSPro lists it, so full course play is $250 a year, the same as the radar units but with the shorter room a camera allows.",
+  "url": "https://squaregolf.com/",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "PlayBetter",
+      "name": "Square Golf with PlayBetter SimStudio COMPLETE",
+      "price": 3694.99,
+      "url": "https://www.playbetter.com/products/square-golf-simulator-launch-monitor-home-studio-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 3694.99,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Square Golf Retractable",
+      "price": 4039.99,
+      "url": "https://rainorshinegolf.com/products/square-golf-launch-monitor-retractable-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4039.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Square Golf SwingBay",
+      "price": 4149,
+      "url": "https://rainorshinegolf.com/products/square-golf-launch-monitor-swingbay-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4149,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "No subscription; 1,000 welcome credits, more sold as needed",
+        "perYear": 0
+      }
+    ],
+    "courses": {
+      "label": "GSPro (Square course credits are not priced on the pages we read)",
+      "perYear": 250
+    },
+    "gspro": {
+      "label": "GSPro",
+      "perYear": 250
+    },
+    "note": "Square Golf says no subscription is needed for practice features; course play uses credits."
+  },
+  "bestFor": "A short room on a tight budget.",
+  "skipIf": "You want Square’s own course library priced up front; its credit prices were not on the pages we read.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://www.playbetter.com/products/square-golf-simulator-launch-monitor-home-studio-package",
+    "https://rainorshinegolf.com/products/square-golf-launch-monitor-retractable-package",
+    "https://rainorshinegolf.com/products/square-golf-launch-monitor-swingbay-package",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://squaregolf.com/pages/faq-gq",
+    "https://gsprogolf.com/"
+  ]
+}

@@ -1,0 +1,110 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CONFIDENCE, categoryByName, YEARS, SIG_PROJECTOR, DATA_DATE_LABEL } from '../../lib/site';
+import { cheapest, spread, fiveYear, cheapestPlay, usd, usdExact, perYear } from '../../lib/cost';
+
+export async function getStaticPaths() {
+  const listings = await getCollection('listings');
+  return listings.map((listing) => ({ params: { id: listing.id }, props: { listing } }));
+}
+
+const { listing } = Astro.props;
+const d = listing.data;
+const conf = CONFIDENCE[d.pricingConfidence];
+const cat = categoryByName(d.category);
+const c = cheapest(d.packages);
+const s = spread(d.packages);
+const f = fiveYear(d.packages, d.software);
+const linkFor = (pk: { retailer: string; url: string }) => d.affiliateUrls[pk.retailer] ?? pk.url;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: d.name,
+    brand: { '@type': 'Brand', name: d.brand },
+    description: d.summary,
+    offers: {
+      '@type': 'AggregateOffer',
+      priceCurrency: 'USD',
+      lowPrice: Math.min(...d.packages.map((p) => p.price)).toFixed(2),
+      highPrice: Math.max(...d.packages.map((p) => p.price)).toFixed(2),
+      offerCount: d.packages.length,
+    },
+  },
+];
+const title = `${d.name} Golf Simulator Cost: ${d.packages.length} Package${d.packages.length > 1 ? 's' : ''}`;
+---
+<BaseLayout title={title} description={`${d.summary} Read ${DATA_DATE_LABEL}.`.slice(0, 158)} jsonLd={jsonLd}>
+  <div class="wrap prose wide">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/all/">All packages</a> / {d.name}</p>
+    <h1>{d.name} golf simulator cost</h1>
+    <div class="meta">
+      <span class={`tag ${conf.tone}`}>{conf.label}</span>
+      {cat && <span class="tag neutral"><a href={`/category/${cat.slug}/`}>{cat.short}</a></span>}
+      <span class="tag neutral">Read {d.lastChecked}</span>
+    </div>
+    <p class="lead">{d.summary} {d.technology}.</p>
+    {c && <p><a class="btn" href={linkFor(c)} rel="sponsored noopener" target="_blank">See the cheapest package at {c.retailer}</a></p>}
+
+    <div class="panel">
+      <h2>What the numbers say</h2>
+      <p>{d.differentiator}</p>
+    </div>
+
+    <div class="figures">
+      <div><span>Cheapest ready to play</span><strong>{c ? usd(c.readyPrice!) : 'Not computed'}</strong></div>
+      <div><span>Gap across retailers</span><strong>{s != null ? usd(s) : 'One retailer'}</strong></div>
+      <div><span>Cheapest course play</span><strong>{cheapestPlay(d.software) ? perYear(cheapestPlay(d.software)!.perYear) : 'Not checked'}</strong></div>
+      <div><span>{YEARS}-year total</span><strong>{f != null ? usd(f) : 'Not computed'}</strong></div>
+    </div>
+
+    <h2>{d.name} packages by retailer</h2>
+    <div class="table-wrap">
+      <table class="stack">
+        <caption>Full packages, cheapest ready-to-play first</caption>
+        <thead><tr><th scope="col">Package</th><th scope="col">Listed price</th><th scope="col">Projector</th><th scope="col">Ready to play</th><th scope="col">Software included</th></tr></thead>
+        <tbody>
+          {d.packages.map((pk) => (
+            <tr>
+              <th scope="row"><a href={linkFor(pk)} rel="sponsored noopener" target="_blank">{pk.name}</a><br /><span class="small">{pk.retailer}</span></th>
+              <td data-label="Listed price">{usdExact(pk.price)}</td>
+              <td data-label="Projector">{pk.projector === true ? 'Included' : pk.projector === false ? `Not included (+${usd(SIG_PROJECTOR)})` : 'Not checked'}</td>
+              <td data-label="Ready to play">{pk.readyPrice != null ? usdExact(pk.readyPrice) : 'Not computed'}</td>
+              <td data-label="Software included">{pk.softwareIncluded ?? <span class="small">Not stated</span>}{pk.note && <><br /><span class="small">{pk.note}</span></>}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="small">What each retailer's package line includes: {[...new Map(d.packages.map((pk) => [pk.retailer, pk.line])).entries()].map(([r, line], i) => <>{i > 0 && '; '}<strong>{r}</strong>: {line}</>)}.</p>
+
+    <h2>Software you pay for every year</h2>
+    {d.software.plans.length > 0 ? (
+      <ul>{d.software.plans.map((pl) => <li>{pl.name}: {perYear(pl.perYear)}</li>)}</ul>
+    ) : <p>The brand's own plans were not checked on the pages we read.</p>}
+    <p><strong>Brand course play:</strong> {d.software.courses ? `${d.software.courses.label}, ${perYear(d.software.courses.perYear)}.` : 'Not computed.'} <strong>GSPro:</strong> {d.software.gspro ? `${d.software.gspro.label}, ${perYear(d.software.gspro.perYear)}.` : 'Not on GSPro’s supported list.'}</p>
+    <p class="small">{d.software.note} GSPro runs on a Windows PC with at least a 3060-class graphics card, which no package here includes.</p>
+
+    {(d.bestFor || d.skipIf) && (
+      <div class="two">
+        {d.bestFor && <div><strong>Best for</strong><p>{d.bestFor}</p></div>}
+        {d.skipIf && <div><strong>Skip it if</strong><p>{d.skipIf}</p></div>}
+      </div>
+    )}
+
+    {d.watchOut.length > 0 && (<><h2>Watch out for</h2><ul>{d.watchOut.map((w) => <li>{w}</li>)}</ul></>)}
+
+    <h2>Ask before you buy</h2>
+    <ul>
+      <li>Which projector, screen size and mat come at the listed price, and what does the size I need add?</li>
+      <li>Which software year, if any, is included, and what does it renew at?</li>
+      <li>Does this monitor need a brand plan before GSPro or E6 will connect?</li>
+    </ul>
+    {c && <p><a class="btn" href={linkFor(c)} rel="sponsored noopener" target="_blank">See the cheapest package at {c.retailer}</a></p>}
+
+    <h2>Pages we read</h2>
+    <ul class="sources">{d.sources.map((src) => <li><a href={src} rel="noopener" target="_blank">{src}</a></li>)}</ul>
+    <p class="small">Prices change, and retailers run sales. If this is out of date, <a href="/corrections/">tell us</a>.</p>
+  </div>
+</BaseLayout>

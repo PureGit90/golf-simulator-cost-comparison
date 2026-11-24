@@ -1,0 +1,64 @@
+{
+  "name": "TruGolf Apogee",
+  "directoryType": "product",
+  "brand": "TruGolf",
+  "technology": "Camera",
+  "summary": "TruGolf Apogee golf simulator packages from 2 retailers, from $9,841 ready to play, with the software you pay for each year.",
+  "differentiator": "Not on GSPro’s supported list, and we did not check TruGolf’s own software prices, so this is the one listing with no five-year figure. Ask the retailer what E6 by TruGolf costs a year before comparing it with the GSPro-ready cameras at the same price.",
+  "url": "https://trugolf.com/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "TruGolf Apogee Retractable",
+      "price": 9840.99,
+      "url": "https://rainorshinegolf.com/products/trugolf-apogee-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 9840.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "TruGolf Apogee SwingBay",
+      "price": 9999,
+      "url": "https://rainorshinegolf.com/products/trugolf-apogee-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 9999,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Apogee Golf Simulator Package, High End Upgrade",
+      "price": 22699,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/apogee-golf-simulator-package-high-end-upgrade",
+      "projector": null,
+      "softwareIncluded": null,
+      "note": "High End line contents not checked.",
+      "readyPrice": null,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [],
+    "courses": null,
+    "gspro": null,
+    "note": "TruGolf’s own software prices were not checked, and the Apogee is not on GSPro’s supported list, so no software cost is computed."
+  },
+  "bestFor": "Buyers committed to TruGolf’s E6 software.",
+  "skipIf": "You want GSPro.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/trugolf-apogee-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/trugolf-apogee-swingbay-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/apogee-golf-simulator-package-high-end-upgrade",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://gsprogolf.com/"
+  ]
+}

@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CostTable from '../../components/CostTable.astro';
+import { CATEGORIES, DATA_DATE_LABEL } from '../../lib/site';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((c) => ({ params: { slug: c.slug }, props: { cat: c } }));
+}
+const { cat } = Astro.props;
+const listings = (await getCollection('listings')).filter((l) => l.data.category === cat.name);
+---
+<BaseLayout title={cat.seoTitle} description={`${listings.length} launch monitors with full packages ${cat.name.toLowerCase()} ready to play. ${cat.intro}`.slice(0, 155)}>
+  <div class="wrap prose wide">
+    <p class="crumbs"><a href="/">Home</a> / {cat.name}</p>
+    <h1>Golf simulator packages {cat.name.charAt(0).toLowerCase() + cat.name.slice(1)}</h1>
+    <p class="lead">{cat.intro} Read {DATA_DATE_LABEL}.</p>
+    <CostTable listings={listings} caption={`${listings.length} launch monitors, cheapest first`} />
+    <p>Budget bands use the cheapest ready-to-play package for each monitor. See <a href="/all/">all launch monitors</a> or the <a href="/golf-simulator-software-costs/">software costs</a>.</p>
+  </div>
+</BaseLayout>

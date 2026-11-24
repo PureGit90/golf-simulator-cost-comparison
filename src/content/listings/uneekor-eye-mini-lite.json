@@ -1,0 +1,120 @@
+{
+  "name": "Uneekor EYE MINI Lite",
+  "directoryType": "product",
+  "brand": "Uneekor",
+  "technology": "Camera, sits beside the ball, wired Ethernet",
+  "summary": "Uneekor EYE MINI Lite golf simulator packages from 4 retailers, from $4,694 ready to play, with the software you pay for each year.",
+  "differentiator": "Four retailers, $806 between the cheapest ready-to-play package (PlayBetter, $4,694 with projector) and the dearest (Total Golf Simulators, $5,500). The catch is software: Uneekor’s free plan blocks third-party programs, so GSPro means Pro+ at $299 a year. Rain or Shine includes that first year, which narrows its gap to about $200.",
+  "url": "https://uneekor.com/en-us",
+  "category": "Under $5,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "PlayBetter",
+      "name": "Uneekor EYE MINI LITE with PlayBetter SimStudio COMPLETE",
+      "price": 4694,
+      "url": "https://www.playbetter.com/products/uneekor-eye-mini-lite-golf-launch-monitor-simulator-studio-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4694,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Uneekor EYE MINI Lite SIG Golf Simulator Package",
+      "price": 4299.99,
+      "url": "https://shopindoorgolf.com/products/uneekor-eye-mini-lite-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 4799.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE MINI Lite Retractable",
+      "price": 5039.99,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-mini-lite-retractable-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5039.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE MINI Lite SwingBay",
+      "price": 5198,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-mini-lite-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": "Uneekor Pro+ with GSPro, first year ($299 value)",
+      "note": null,
+      "readyPrice": 5198,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Uneekor Eye Mini Lite Golf Simulator Package",
+      "price": 5500,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-eye-mini-lite-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 5500,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Player (free: driving range, no third-party software)",
+        "perYear": 0
+      },
+      {
+        "name": "Pro (third-party software, Refine with 5 courses)",
+        "perYear": 199
+      },
+      {
+        "name": "Pro+ (Pro plus a GSPro year)",
+        "perYear": 299
+      },
+      {
+        "name": "Champion+ (with GSPro)",
+        "perYear": 499
+      },
+      {
+        "name": "Ultimate+ (with GSPro)",
+        "perYear": 699
+      }
+    ],
+    "courses": {
+      "label": "Pro (Refine, 5 courses)",
+      "perYear": 199
+    },
+    "gspro": {
+      "label": "Pro+ (includes GSPro); the free Player plan does not allow third-party software",
+      "perYear": 299
+    },
+    "note": "GSPro on a Uneekor needs at least the Pro plan. Pro+ at $299 is cheaper than Pro plus a separate GSPro licence ($449)."
+  },
+  "bestFor": "Camera data beside the ball at the lowest package price here.",
+  "skipIf": "You expected GSPro to cost only GSPro’s $250.",
+  "watchOut": [
+    "The EYE MINI Lite connects by Ethernet, not Wi-Fi (Rain or Shine flags this on its page)."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://www.playbetter.com/products/uneekor-eye-mini-lite-golf-launch-monitor-simulator-studio-package",
+    "https://shopindoorgolf.com/products/uneekor-eye-mini-lite-golf-simulator-package",
+    "https://rainorshinegolf.com/products/uneekor-eye-mini-lite-retractable-package",
+    "https://rainorshinegolf.com/products/uneekor-eye-mini-lite-swingbay-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-eye-mini-lite-golf-simulator-package",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://uneekor.com/en-us/discover/software-and-memberships",
+    "https://gsprogolf.com/"
+  ]
+}

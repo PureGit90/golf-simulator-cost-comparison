@@ -1,0 +1,62 @@
+{
+  "name": "SkyTrak ST Pro",
+  "directoryType": "product",
+  "brand": "SkyTrak",
+  "technology": "Photometric camera, sits beside the ball",
+  "summary": "SkyTrak ST Pro golf simulator packages from 1 retailer, from $7,540 ready to play, with the software you pay for each year.",
+  "differentiator": "Only one full package for it among the four retailers we read, so there is no price to compare against. Same SkyTrak software costs as the ST Max ($299.99 a year for course play) and the same missing GSPro support, at roughly $3,000 more for the package.",
+  "url": "https://www.skytrakgolf.com/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "SkyTrak ST PRO SIG Golf Simulator Package",
+      "price": 7039.99,
+      "url": "https://shopindoorgolf.com/products/skytrak-st-pro-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 7539.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Essential (no course play)",
+        "perYear": 99.99
+      },
+      {
+        "name": "Core: Foresight (50+ courses)",
+        "perYear": 299.99
+      },
+      {
+        "name": "Core: Trackman (50+ courses)",
+        "perYear": 349.99
+      },
+      {
+        "name": "Elite (100+ courses)",
+        "perYear": 599.99
+      }
+    ],
+    "courses": {
+      "label": "Core: Foresight",
+      "perYear": 299.99
+    },
+    "gspro": null,
+    "note": "SkyTrak is not on GSPro’s list of supported launch monitors as of the date we read it."
+  },
+  "bestFor": "SkyTrak owners upgrading inside the SkyTrak ecosystem.",
+  "skipIf": "You want to compare prices or play GSPro.",
+  "watchOut": [
+    "Shop Indoor Golf also lists ST Pro garage and DIY studio packages; their contents were not checked, so they are left out."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://shopindoorgolf.com/products/skytrak-st-pro-golf-simulator-package",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://www.skytrakgolf.com/pages/membership",
+    "https://gsprogolf.com/"
+  ]
+}

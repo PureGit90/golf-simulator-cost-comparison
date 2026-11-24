@@ -1,0 +1,83 @@
+{
+  "name": "ProTee VX",
+  "directoryType": "product",
+  "brand": "ProTee United",
+  "technology": "Camera, sits beside the ball",
+  "summary": "ProTee VX golf simulator packages from 3 retailers, from $9,495 ready to play, with the software you pay for each year.",
+  "differentiator": "The tightest price spread here: four packages from three retailers within $504. Retailers compete on price for it, so pick on screen size and service rather than chasing a deal.",
+  "url": "https://proteeunited.com/",
+  "category": "$5,000 to $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "PlayBetter",
+      "name": "ProTee VX with PlayBetter SimStudio COMPLETE",
+      "price": 9495,
+      "url": "https://www.playbetter.com/products/protee-vx-pro-with-playbetter-simstudio-complete-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 9495,
+      "line": "SimStudio COMPLETE: enclosure, impact screen, side barriers, hitting and putting mats, Optoma ZW350ST projector"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "ProTee VX Sim Package",
+      "price": 9590,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/protee-sim-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 9590,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "ProTee VX Retractable",
+      "price": 9839.99,
+      "url": "https://rainorshinegolf.com/products/protee-vx-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 9839.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "ProTee VX SwingBay",
+      "price": 9999,
+      "url": "https://rainorshinegolf.com/products/protee-vx-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 9999,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    }
+  ],
+  "software": {
+    "plans": [],
+    "courses": {
+      "label": "GSPro (the brand’s own plans were not checked)",
+      "perYear": 250
+    },
+    "gspro": {
+      "label": "GSPro",
+      "perYear": 250
+    },
+    "note": "ProTee's own software plans were not checked; the course-play figure uses GSPro, which lists this monitor as supported and needs a Windows PC."
+  },
+  "bestFor": "Buyers who already chose the VX and want the simplest decision.",
+  "skipIf": "You need to know ProTee’s own software prices; we did not check them.",
+  "watchOut": [],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://www.playbetter.com/products/protee-vx-pro-with-playbetter-simstudio-complete-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/protee-sim-package",
+    "https://rainorshinegolf.com/products/protee-vx-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/protee-vx-swingbay-golf-simulator-package",
+    "https://www.playbetter.com/collections/golf-simulator",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://gsprogolf.com/"
+  ]
+}

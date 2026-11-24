@@ -1,0 +1,107 @@
+{
+  "name": "Uneekor EYE XO2",
+  "directoryType": "product",
+  "brand": "Uneekor",
+  "technology": "Overhead camera",
+  "summary": "Uneekor EYE XO2 golf simulator packages from 3 retailers, from $11,341 ready to play, with the software you pay for each year.",
+  "differentiator": "Same pattern as the EYE XO: Shop Indoor Golf’s lower sticker ($11,139.99) becomes $11,639.99 with a projector, $299 more than Rain or Shine’s retractable package with one included. Software stays at Uneekor’s $199 to $299 a year, a fraction of Trackman’s.",
+  "url": "https://uneekor.com/en-us",
+  "category": "Over $10,000",
+  "pricingConfidence": "vendor",
+  "packages": [
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE XO2 Retractable",
+      "price": 11340.99,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-xo2-retractable-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 11340.99,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Rain or Shine Golf",
+      "name": "Uneekor EYE XO2 SwingBay",
+      "price": 11499,
+      "url": "https://rainorshinegolf.com/products/uneekor-eye-xo2-swingbay-golf-simulator-package",
+      "projector": true,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 11499,
+      "line": "SwingBay or retractable screen, Optoma ZW350ST projector, SwingTurf mat; first-year software varies by monitor"
+    },
+    {
+      "retailer": "Shop Indoor Golf",
+      "name": "Uneekor EYE XO2 SIG Golf Simulator Package",
+      "price": 11139.99,
+      "url": "https://shopindoorgolf.com/products/uneekor-eye-xo2-golf-simulator-package",
+      "projector": false,
+      "softwareIncluded": null,
+      "note": null,
+      "readyPrice": 11639.99,
+      "line": "SIG enclosure, SIGPRO screen, mat; no projector (cheapest add-on +$500)"
+    },
+    {
+      "retailer": "Total Golf Simulators",
+      "name": "Uneekor XO2 Golf Simulator Package, High End",
+      "price": 17867,
+      "url": "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-xo2-golf-simulator-package-high-end",
+      "projector": null,
+      "softwareIncluded": null,
+      "note": "High End line contents not checked.",
+      "readyPrice": null,
+      "line": "Carl's Place DIY enclosure and screen, HotShot mat, BenQ short-throw projector"
+    }
+  ],
+  "software": {
+    "plans": [
+      {
+        "name": "Player (free: driving range, no third-party software)",
+        "perYear": 0
+      },
+      {
+        "name": "Pro (third-party software, Refine with 5 courses)",
+        "perYear": 199
+      },
+      {
+        "name": "Pro+ (Pro plus a GSPro year)",
+        "perYear": 299
+      },
+      {
+        "name": "Champion+ (with GSPro)",
+        "perYear": 499
+      },
+      {
+        "name": "Ultimate+ (with GSPro)",
+        "perYear": 699
+      }
+    ],
+    "courses": {
+      "label": "Pro (Refine, 5 courses)",
+      "perYear": 199
+    },
+    "gspro": {
+      "label": "Pro+ (includes GSPro); the free Player plan does not allow third-party software",
+      "perYear": 299
+    },
+    "note": "GSPro on a Uneekor needs at least the Pro plan. Pro+ at $299 is cheaper than Pro plus a separate GSPro licence ($449)."
+  },
+  "bestFor": "Overhead camera buyers below Trackman money.",
+  "skipIf": "You do not need the XO2 over the XO; the step is about $3,000.",
+  "watchOut": [
+    "Total Golf Simulators’ High End package is left out of the cheapest price because its contents were not checked."
+  ],
+  "lastChecked": "2026-11-23",
+  "sources": [
+    "https://rainorshinegolf.com/products/uneekor-eye-xo2-retractable-golf-simulator-package",
+    "https://rainorshinegolf.com/products/uneekor-eye-xo2-swingbay-golf-simulator-package",
+    "https://shopindoorgolf.com/products/uneekor-eye-xo2-golf-simulator-package",
+    "https://totalgolfsimulators.com/collections/sim-packages/products/uneekor-xo2-golf-simulator-package-high-end",
+    "https://rainorshinegolf.com/collections/golf-simulator-packages",
+    "https://shopindoorgolf.com/collections/golf-simulators",
+    "https://totalgolfsimulators.com/collections/sim-packages",
+    "https://uneekor.com/en-us/discover/software-and-memberships",
+    "https://gsprogolf.com/"
+  ]
+}
