@@ -5,6 +5,6 @@ export default defineConfig({
   // /publish-directory updates this to the approved domain before the
   // production build, once GATE has approved one (see build-metadata's
   // `domain` field) — it stays a placeholder through build and preview.
-  site: 'https://example.com',
+  site: 'https://golfsimulatorcostcompared.com',
   integrations: [sitemap()],
 });
