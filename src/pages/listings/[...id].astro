@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { CONFIDENCE, categoryByName, YEARS, SIG_PROJECTOR, DATA_DATE_LABEL } from '../../lib/site';
+import { CONFIDENCE, categoryByName, YEARS, SIG_PROJECTOR, DATA_DATE_LABEL, AFFILIATE_PARAMS } from '../../lib/site';
 import { cheapest, spread, fiveYear, cheapestPlay, usd, usdExact, perYear } from '../../lib/cost';
 
 export async function getStaticPaths() {
@@ -16,7 +16,14 @@ const cat = categoryByName(d.category);
 const c = cheapest(d.packages);
 const s = spread(d.packages);
 const f = fiveYear(d.packages, d.software);
-const linkFor = (pk: { retailer: string; url: string }) => d.affiliateUrls[pk.retailer] ?? pk.url;
+const linkFor = (pk: { retailer: string; url: string }) => {
+  if (d.affiliateUrls[pk.retailer]) return d.affiliateUrls[pk.retailer];
+  const params = AFFILIATE_PARAMS[pk.retailer];
+  if (!params) return pk.url;
+  const u = new URL(pk.url);
+  for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
+  return u.toString();
+};
 const jsonLd = [
   {
     '@context': 'https://schema.org',

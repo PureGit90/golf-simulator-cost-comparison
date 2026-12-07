@@ -76,3 +76,9 @@ export const HERO_PANEL: {
 
 export const categoryBySlug = (slug: string) => CATEGORIES.find((c) => c.slug === slug);
 export const categoryByName = (name: string) => CATEGORIES.find((c) => c.name === name);
+
+// Affiliate tracking parameters added to every package link at that retailer (deep links to the product page).
+// Shop Indoor Golf runs on Affiliatly, which tracks ?aff=<id> on any store page; approved 2026-12-07.
+export const AFFILIATE_PARAMS: Record<string, Record<string, string>> = {
+  'Shop Indoor Golf': { aff: '939' },
+};
